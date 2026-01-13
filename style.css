@@ -280,6 +280,87 @@ main {
   display: none;
 }
 
+.price {
+  max-width: 1200px;
+  height: 700px;
+  margin: auto;
+  margin-top: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+.price h1 {
+  color: #FFFFFF;
+  font-size: 40px;
+  font-weight: 700;
+}
+.price p {
+  color: rgba(255, 255, 255, 0.8588235294);
+  font-size: 20px;
+  font-weight: 500;
+  width: 50%;
+}
+.price .price-divs {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 70px;
+}
+.price .price-divs .price-div1 {
+  width: 42%;
+  height: 200px;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  gap: 70px;
+  padding: 40px;
+}
+.price .price-divs .price-div1 .price-txt {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+.price .price-divs .price-div1 .price-txt h1 {
+  color: #23A6F0;
+  font-size: 24px;
+  font-weight: 700;
+}
+.price .price-divs .price-div1 .price-txt p {
+  color: #737373;
+  font-size: 14px;
+  font-weight: 600;
+  width: 100%;
+}
+.price .price-divs .price-div1 .price-und {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 30px;
+}
+.price .price-divs .price-div1 .price-und button {
+  background-color: #23A6F0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 10px 20px;
+  padding: 15px 45px;
+}
+
 @media (max-width: 600px) {
   header {
     width: 100%;
@@ -453,5 +534,58 @@ main {
   }
   .app div .app2 {
     display: block;
+  }
+  .price {
+    margin-top: 300px;
+  }
+  .price p {
+    width: 80%;
+  }
+  .price .price-divs {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 0;
+  }
+  .price .price-divs .price-div1 {
+    width: 65%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px;
+  }
+  .price .price-divs .price-div1 .price-txt {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+  }
+  .price .price-divs .price-div1 .price-und {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+  }
+  .price .price-divs .price-div1 .price-und button {
+    background-color: #23A6F0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 10px 20px;
+    padding: 15px 45px;
   }
 }/*# sourceMappingURL=style.css.map */
