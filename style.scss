@@ -129,7 +129,7 @@ header{
 }
 main{
     width: 100%;
-    height: 5000px;
+    height: 4000px;
     background-color: #252B42;
     position: absolute;
 }
@@ -334,6 +334,28 @@ main{
         }
     }
 }
+.world{
+    max-width: 1200px;
+    height: 330px;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .world-ps{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        h1{
+            @include h1;
+            width: 70%;
+        }
+        p{
+            @include p;
+            width: 60%;
+        }
+    }
+}
 @media (max-width: 600px){
     header{
         width: 100%;
@@ -428,6 +450,9 @@ main{
             width: 90%;
             margin-left: 20px;
         }
+    }
+    main{
+        height: 6000px;
     }
     .ppl{
         max-width: 1200px;
@@ -539,6 +564,34 @@ main{
                     }
                 }
             }
+        }
+    }
+    .world{
+        max-width: 1200px;
+        height: 330px;
+        margin: auto;
+        margin-top: 600px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+        .world-ps{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 40px;
+            h1{
+                @include h1;
+                width: 100%;
+            }
+            p{
+                @include p;
+                width: 100%;
+            }
+        }
+        .world-img{
+            width: 80%;
         }
     }
 }
